@@ -16,7 +16,7 @@ No build step, no dependencies, no external assets — just one `.html` file.
 
 ## 🔗 Live Preview
 
-**[→ Open Live Demo](https://your-username.github.io/your-repo-name/)**
+**[→ Open Live Demo](https://hadipashaw.github.io/lilium-pinkblue/)**
 
 > Replace the link above once the page is deployed (see **Deploying to GitHub Pages** below).
 
@@ -59,6 +59,4 @@ python3 -m http.server 8000
 2. Push the repo, then in **Settings → Pages**, set the source to your default branch (root folder).
 3. GitHub will give you a URL like `https://your-username.github.io/your-repo-name/` — paste that into the **Live Preview** section above.
 
-## 📄 License
 
-Add your preferred license here (e.g. MIT).
