@@ -10,15 +10,12 @@ No build step, no dependencies, no external assets — just one `.html` file.
 
 ![Preview](./screenshot.png)
 
-> Replace `screenshot.png` above with your own screenshot: drop a PNG with that exact name into the repo's root (next to this README), or change the path in this line to match your file name/location.
 
 ---
 
 ## 🔗 Live Preview
 
 **[→ Open Live Demo](https://hadipashaw.github.io/lilium-pinkblue/)**
-
-> Replace the link above once the page is deployed (see **Deploying to GitHub Pages** below).
 
 ---
 
@@ -52,11 +49,4 @@ open index.html        # macOS
 python3 -m http.server 8000
 # then visit http://localhost:8000
 ```
-
-## 🌐 Deploying to GitHub Pages
-
-1. Make sure the HTML file is named `index.html` (or set it as the entry file in Pages settings).
-2. Push the repo, then in **Settings → Pages**, set the source to your default branch (root folder).
-3. GitHub will give you a URL like `https://your-username.github.io/your-repo-name/` — paste that into the **Live Preview** section above.
-
 
